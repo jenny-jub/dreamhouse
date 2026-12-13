@@ -1,0 +1,16 @@
+{
+  "name": "드림하우스",
+  "short_name": "드림하우스",
+  "description": "10년 뒤 지을 집의 아이디어를 모으고 2D·3D로 설계하는 앱",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3ede4",
+  "theme_color": "#f3ede4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
